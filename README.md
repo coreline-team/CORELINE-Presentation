@@ -3,6 +3,10 @@
 
 ### A new approach to wearable back support
 
+![CORELINE Product Vision](coreline-vision.webp)
+
+*Concept visualization. Product design and intended features are subject to development, testing and validation.*
+
 ## About CORELINE
 
 CORELINE is an independent hardware project focused on developing an innovative wearable back support product for everyday activities and physically demanding work.
@@ -17,8 +21,12 @@ CORELINE is being developed with the following objectives:
 - Comfortable and adjustable fit
 - Freedom of movement during everyday activities
 - Modern and functional design
-- Integration of smart wearable technologies
+- Future integration of smart wearable technologies
 - Suitability for an international consumer market
+
+![CORELINE Design Concept](coreline-concept.webp)
+
+*Illustrative design concept, not a photograph of a manufactured prototype. Visual effects and proposed features are conceptual.*
 
 ## Development Status
 
@@ -27,6 +35,8 @@ CORELINE is currently at the concept and development stage.
 The project is exploring engineering development, prototyping, manufacturing partnerships and international commercialization opportunities.
 
 Product features and specifications remain subject to engineering development, testing and validation.
+
+No crowdfunding campaign is currently live.
 
 ## Partnership Opportunities
 
@@ -57,4 +67,4 @@ Email: coreline.team@gmail.com
 
 ---
 
-CORELINE — Designed for a better-supported everyday life.
+**CORELINE — MOVE FREELY. LIVE CONFIDENTLY.**
